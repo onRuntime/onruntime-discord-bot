@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@gathertown/gather-game-client": "^43.0.1",
-    "@types/node-cron": "^3.0.11",
+    "@types/node-cron": "^4.0.0",
     "discord.js": "^14.11.0",
     "dixt": "^2.2.1",
     "dixt-plugin-affix": "^1.0.9",
